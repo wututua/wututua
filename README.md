@@ -46,7 +46,12 @@
 
 ## Tokens 数据
 
-<a href="https://tokens.ci/u/wututua"><img alt="Tokens Stats for @wututua" src="https://tokens.ci/api/embed/wututua/svg?template=graph&rank=percent&tokens=compact&cost=compact" /></a>
+<p align="center">
+  <a href="https://tokens.ci/u/wututua">
+    <img alt="Tokens Stats for @wututua"
+         src="https://tokens.ci/api/embed/wututua/svg?template=graph&rank=percent&tokens=compact&cost=compact" />
+  </a>
+</p>
 
 ---
 
