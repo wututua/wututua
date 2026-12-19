@@ -17,7 +17,8 @@
 - 🎓 一名在校大学生，目前正在学习软件开发
 - 🌱 正在学习 **Vue、Python、C++、Rust 和 Go**
 - 💡 喜欢尝试新技术，也在通过实践不断提升自己
-- 📫 联系方式：[wututua@qq.com](mailto:wututua@qq.com)
+- 📫 联系方式：[wututuaaa@gmail.com](mailto:wututuaaa@gmail.com)
+- 🔗 最近活动于 CNB：[CNB](https://cnb.cool/u/wututu)
 
 ## 技术栈
 
